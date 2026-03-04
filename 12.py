@@ -2,4 +2,10 @@
 # pedir grados celsius y conviertelos
 
 Celsius =  float(input("Ingresa los grados Celsius:"))
-Fahrenheit = float(input("Ingresa los Fahrenhe"))
+
+f = (Celsius * 9/5)  + 32
+
+
+print ("el resultado es de: ", f)
+
+#cambiuos nuevos para git
